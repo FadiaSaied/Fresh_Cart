@@ -108,6 +108,4 @@ https://e-commerce-fadia-saied.vercel.app/
 
 
 
----
 
-*Developed as part of my Front-End Development learning journey to practice building responsive web applications with Angular and REST API integration.*
