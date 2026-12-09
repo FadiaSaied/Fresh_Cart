@@ -8,12 +8,22 @@ e-commerce-fadia-saied.vercel.app
 
 ## 📌 Features
 
-### 🔐 Authentication & Authorization
+### 🔐 Authentication
 - User Registration and Login
 - Forgot Password and Change Password
 - Form validation for authentication forms
 - User session management
 - Logout functionality
+
+### ⚙️ Angular Features & Architecture
+- Used TypeScript Interfaces to define data models and ensure type safety across the application.
+- Implemented HTTP Interceptors for:
+  - Global error handling.
+  - Loading state management.
+  - HTTP request header configuration.
+- Implemented Route Guards to protect restricted routes based on authentication status.
+- Used Angular Services to organize application logic and handle API communication.
+- Integrated REST APIs to manage application data.
 
 ### 🏠 Home Page
 - Responsive navigation bar
@@ -92,11 +102,9 @@ e-commerce-fadia-saied.vercel.app
 
 5. Open `http://localhost:4200` in your browser.
 
-## 👩‍💻 Developer
 
-**Fadia Saied**
 
-[GitHub](https://github.com/FadiaSaied) | [LinkedIn](https://www.linkedin.com/in/fadia-saied/)
+
 
 ---
 
