@@ -1,59 +1,103 @@
-# ECommerce
+# E-Commerce Web Application 🛍️
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.6.
+A responsive E-Commerce web application built with **Angular 22, TypeScript, and Tailwind CSS**, featuring user authentication, product browsing, shopping cart management, wishlist, and order tracking.
 
-## Development server
+## 🚀 Live Demo
 
-To start a local development server, run:
+e-commerce-fadia-saied.vercel.app
 
-```bash
-ng serve
-```
+## 📌 Features
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 🔐 Authentication & Authorization
+- User Registration and Login
+- Forgot Password and Change Password
+- Form validation for authentication forms
+- User session management
+- Logout functionality
 
-## Code scaffolding
+### 🏠 Home Page
+- Responsive navigation bar
+- Image slider
+- Product categories display
+- Featured products section
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 🛒 Products
+- Browse and display product listings
+- View product details
+- Add products to the shopping cart
+- Add products to the wishlist
 
-```bash
-ng generate component component-name
-```
+### 📂 Categories
+- Display available categories
+- Browse category details
+- View products belonging to a specific category
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### 🏷️ Brands
+- Display available brands
+- View brand details
+- Browse products associated with a specific brand
 
-```bash
-ng generate --help
-```
+### 🛍️ Shopping Cart
+- Display cart items
+- Update product quantities
+- Remove individual products
+- Clear the entire cart
+- Automatically calculate the total price based on cart updates
 
-## Building
+### ❤️ Wishlist
+- Display wishlist products
+- Add products to the wishlist
+- Remove products from the wishlist
 
-To build the project run:
+### 📦 Orders
+- Display the user's order history
 
-```bash
-ng build
-```
+### 📱 Responsive Design
+- Responsive layouts for desktop, tablet, and mobile devices
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## 🛠️ Technologies Used
+- Angular 22
+- TypeScript
+- Tailwind CSS
+- HTML5
+- REST API Integration
+- Angular Routing
+- Reactive Forms & Form Validation
 
-## Running unit tests
+## ⚙️ Installation & Setup
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+1. Clone the repository:
 
-```bash
-ng test
-```
+   ```bash
+   git clone https://github.com/FadiaSaied/e-commerce.git
+   ```
 
-## Running end-to-end tests
+2. Navigate to the project directory:
 
-For end-to-end (e2e) testing, run:
+   ```bash
+   cd e-commerce
+   ```
 
-```bash
-ng e2e
-```
+3. Install dependencies:
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+   ```bash
+   npm install
+   ```
 
-## Additional Resources
+4. Run the development server:
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+   ```bash
+   ng serve
+   ```
+
+5. Open `http://localhost:4200` in your browser.
+
+## 👩‍💻 Developer
+
+**Fadia Saied**
+
+[GitHub](https://github.com/FadiaSaied) | [LinkedIn](https://www.linkedin.com/in/fadia-saied/)
+
+---
+
+*Developed as part of my Front-End Development learning journey to practice building responsive web applications with Angular and REST API integration.*
