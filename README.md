@@ -2,9 +2,11 @@
 
 A responsive E-Commerce web application built with **Angular 22, TypeScript, and Tailwind CSS**, featuring user authentication, product browsing, shopping cart management, wishlist, and order tracking.
 
-## 🚀 Live Demo
+🚀 Live Demo
 
-e-commerce-fadia-saied.vercel.app
+https://e-commerce-fadia-saied.vercel.app/
+
+
 
 ## 📌 Features
 
