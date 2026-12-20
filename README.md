@@ -1,4 +1,4 @@
-# E-Commerce Web Application 🛍️
+# Fresh Cart E-Commerce Web Application 🛍️
 
 A responsive E-Commerce web application built with **Angular 22, TypeScript, and Tailwind CSS**, featuring user authentication, product browsing, shopping cart management, wishlist, and order tracking.
 
