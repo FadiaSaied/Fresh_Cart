@@ -81,7 +81,7 @@ https://e-commerce-fadia-saied.vercel.app/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/FadiaSaied/e-commerce.git
+   git clone https://github.com/FadiaSaied/Fresh_Cart.git
    ```
 
 2. Navigate to the project directory:
